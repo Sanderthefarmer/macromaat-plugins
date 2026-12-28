@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "macromaat": {
+      "type": "http",
+      "url": "https://mcp.macromaat.com/mij"
+    }
+  }
+}

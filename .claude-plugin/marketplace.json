@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "macromaat",
+  "description": "Macromaat for app users and for coaches.",
+  "owner": {
+    "name": "Macromaat",
+    "email": "info@macromaat.com",
+    "url": "https://macromaat.com"
+  },
+  "plugins": [
+    {
+      "name": "macromaat",
+      "source": "./macromaat",
+      "description": "Log meals, plan your week and follow your training in Macromaat, the Dutch app for food, training and habits."
+    },
+    {
+      "name": "macromaat-coaches",
+      "source": "./macromaat-coaches",
+      "description": "See your day, prepare client sessions and get plans, messages and invoices ready in Macromaat, software for trainers and coaches."
+    }
+  ]
+}

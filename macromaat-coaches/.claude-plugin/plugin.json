@@ -1,0 +1,24 @@
+{
+  "name": "macromaat-coaches",
+  "displayName": "Macromaat for Coaches",
+  "version": "1.0.0",
+  "description": "See your day, prepare client sessions and get plans, messages and invoices ready in Macromaat, software for trainers and coaches.",
+  "author": {
+    "name": "Macromaat",
+    "email": "info@macromaat.com",
+    "url": "https://macromaat.com"
+  },
+  "homepage": "https://macromaat.com/coaches",
+  "keywords": [
+    "personal trainer",
+    "nutrition coach",
+    "dietitian",
+    "client management",
+    "agenda",
+    "meal planning",
+    "training plans",
+    "leads",
+    "invoicing",
+    "praktijk"
+  ]
+}
