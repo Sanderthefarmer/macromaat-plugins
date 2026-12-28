@@ -43,5 +43,5 @@ The plugin holds only instructions and the address of the Macromaat server, http
 
 - Privacy: https://macromaat.com/privacy
 - Terms: https://macromaat.com/voorwaarden
-- Help: https://docs.macromaat.com/klant/app/ai-app-verbinden
+- Help: https://docs.macromaat.com/ontwikkelaars/connect-macromaat
 - Contact: https://macromaat.com/contact or info@macromaat.com

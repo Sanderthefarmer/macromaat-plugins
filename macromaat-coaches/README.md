@@ -17,7 +17,7 @@ You choose what the assistant may use, and whether it may only read, prepare som
 
 ## Your clients' privacy
 
-Clients appear by first name only. Food, training, measurements, check-ins and messages of a client are shared only after that client approved it in the app. Last names, contact details, your notes, medical records and blood test results are never shared.
+Clients appear by first name only. Food, training, measurements, check-ins and messages of a client are shared only after that client approved it. Last names, contact details, your notes, medical records and blood test results are never shared.
 
 ## Good to know
 
@@ -50,5 +50,5 @@ The plugin holds only instructions and the address of the Macromaat server, http
 
 - Privacy: https://macromaat.com/privacy
 - Terms: https://macromaat.com/voorwaarden
-- Help: https://docs.macromaat.com/koppelingen/chatgpt-en-claude
+- Help: https://docs.macromaat.com/ontwikkelaars/connect-macromaat-for-coaches
 - Contact: https://macromaat.com/contact or info@macromaat.com
