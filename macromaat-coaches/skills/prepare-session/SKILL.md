@@ -6,7 +6,7 @@ description: "Prepares a coach for a session with one client in Macromaat: what 
 # Prepare a session
 
 1. Find the client with `list_clients` and a search on the first name. "My next session" without a name: look in `list_appointments`.
-2. Call `prepare_for_client` and `get_client`. The first gives the next personal appointment, how much was logged since the previous one, weight, training and points that stand out. The second gives the coming appointments, group lessons too, with packages and credits.
+2. Call `get_client_briefing` and `get_client`. The first gives the next personal appointment, how much was logged since the previous one, weight, training and points that stand out. The second gives the coming appointments, group lessons too, with packages and credits.
 3. Then what the first call only counts: `get_client_goals` when there are goals, `read_conversation` when there are unread messages, and `get_client_checkins` for the latest check-in.
 4. Has the client not approved sharing with this AI app: say so, and stay with `get_client`. Offer `ask_client_ai_consent`, which asks the client in the app after the coach's tap. Do not repeat that offer.
 5. Go deeper only where the coach asks: `get_client_training` (also for one exercise), `get_client_nutrition`, `get_client_measurements`, or `get_client_progress` for a longer period.
