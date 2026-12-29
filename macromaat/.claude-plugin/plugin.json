@@ -1,7 +1,7 @@
 {
   "name": "macromaat",
   "displayName": "Macromaat",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Log meals, plan your week and follow your training in Macromaat, the Dutch app for food, training and habits.",
   "author": {
     "name": "Macromaat",
@@ -9,6 +9,7 @@
     "url": "https://macromaat.com"
   },
   "homepage": "https://macromaat.com/app",
+  "privacyPolicyUrl": "https://macromaat.com/privacy",
   "keywords": [
     "nutrition",
     "meal planning",
